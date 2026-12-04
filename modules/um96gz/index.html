@@ -129,7 +129,9 @@
   .modulex-m10 a.modulex-m10-oge:focus-visible::after,
   .modulex-m10 a.modulex-m10-oge[aria-current="page"]::after { opacity: 1; transform: scaleX(1); }
   .modulex-m10 a.modulex-m10-oge[aria-current="page"] { font-weight: 700; }
-  .modulex-m10-kati a.modulex-m10-oge[aria-current="page"] { color: --accent--; }
+  /* 20 Kas 2026 (görev 20261120-060127-s74y): etkin öge yazısı accent %55 + menü yazısı %45 — menü zemininde açıkta koyulaşır,
+     koyu paletde açılır (baget açık 4.34 → ≥ 4.5; footer-bento ile aynı «mürekkep» kalıbı). Düğme zemini (accent) aynı. */
+  .modulex-m10-kati a.modulex-m10-oge[aria-current="page"] { color: color-mix(in srgb, --accent-- 55%, --menutext--); }
 
   .modulex-m10-sag { display: flex; align-items: center; gap: 10px; }
   .modulex-m10-sag .wm-langbar { margin: 0; }
@@ -226,7 +228,7 @@
     color: --menutext--;
   }
   .modulex-m10-panel-nav a.modulex-m10-oge::after { display: none; }
-  .modulex-m10-panel-nav a.modulex-m10-oge[aria-current="page"] { color: --accent--; }
+  .modulex-m10-panel-nav a.modulex-m10-oge[aria-current="page"] { color: color-mix(in srgb, --accent-- 55%, --menutext--); }
   .modulex-m10-panel-alt { margin-top: auto; padding-top: 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
   .modulex-m10-panel-alt .wm-langbar { margin: 0; }
 
