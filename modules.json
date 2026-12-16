@@ -322,8 +322,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -342,8 +342,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1110,8 +1110,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -1130,8 +1130,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1531,7 +1531,7 @@
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "bg": "var(--mx-site-surface, #f6f7f9)",
         "metin": {
-          "tr": "Altın Baget; ekmek, baklava ve pasta çeşitlerini sabahın erken saatlerinden itibaren sıcak sunar. Görseller temsilîdir; fiyat ve menü bilgileri kurgusaldır.",
+          "tr": "Altın Baget; ekmek, baklava ve pasta çeşitlerini sabahın erken saatlerinden itibaren sıcak sunar.",
           "en": "Altın Baget serves its breads, baklava and pastries warm from the early hours of the morning. Images are representative; prices and menu details are fictional.",
           "ar": "تقدّم ألتين باغيت أنواع الخبز والبقلاوة والحلويات دافئة منذ ساعات الصباح الأولى. الصور تمثيلية وبيانات الأسعار والقائمة افتراضية."
         },
@@ -1637,7 +1637,7 @@
           "ar": "أرقام من المخبز"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية."
         },
@@ -2240,7 +2240,7 @@
           "ar": "ماذا على الطاولة؟"
         },
         "description": {
-          "tr": "Görseller temsilîdir; metin ve rakamlar kurgusaldır.",
+          "tr": "",
           "en": "Images are representative; text and figures are fictional.",
           "ar": "الصور تمثيلية والنصوص والأرقام افتراضية."
         },
@@ -2624,7 +2624,7 @@
           "ar": "Altın Baget"
         },
         "panelText": {
-          "tr": "Görseller temsilîdir; metin ve rakamlar kurgusaldır.",
+          "tr": "",
           "en": "Images are representative; text and figures are fictional.",
           "ar": "الصور تمثيلية والنصوص والأرقام افتراضية."
         },
@@ -3115,7 +3115,7 @@
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
         "text": {
           "tr": "İki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
-          "en": "We reply within two business days. No data is stored on this demo site.",
+          "en": "We reply within two business days. No data is stored on this",
           "ar": "نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "btn1Url": "teklif-al",
@@ -3180,7 +3180,7 @@
         },
         "metin": {
           "tr": "İki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
-          "en": "We reply within two business days. No data is stored on this demo site.",
+          "en": "We reply within two business days. No data is stored on this",
           "ar": "نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "bosluk": "clamp(56px, 8vw, 104px)",
@@ -3266,7 +3266,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "nlLabel": {
